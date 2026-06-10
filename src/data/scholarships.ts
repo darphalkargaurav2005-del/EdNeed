@@ -1,0 +1,147 @@
+export interface Scholarship {
+  id: string;
+  title: string;
+  provider: string;
+  providerLogo?: string;
+  amount: number;
+  currency: string;
+  type: 'merit' | 'need-based' | 'minority' | 'sports' | 'research';
+  eligibility: string[];
+  deadline: string;
+  applicationStatus?: 'open' | 'closed' | 'upcoming';
+  description: string;
+  link: string;
+  category: 'central-govt' | 'state-govt' | 'private' | 'international';
+  minGpa?: number;
+  forClass?: string;
+}
+
+export const scholarships: Scholarship[] = [
+  {
+    id: '1',
+    title: 'National Merit Scholarship Program',
+    provider: 'Ministry of Education, India',
+    amount: 12000,
+    currency: 'INR',
+    type: 'merit',
+    eligibility: ['Class 11-12 students', 'Min 80% in Class 10', 'Family income < 3.5 LPA'],
+    deadline: '2024-03-31',
+    applicationStatus: 'open',
+    description: 'The National Merit Scholarship provides financial assistance to meritorious students from economically weaker sections to support their higher secondary education.',
+    link: '#',
+    category: 'central-govt',
+    minGpa: 80,
+    forClass: '11-12',
+  },
+  {
+    id: '2',
+    title: 'INSPIRE Scholarship for Higher Education',
+    provider: 'Department of Science & Technology',
+    amount: 80000,
+    currency: 'INR',
+    type: 'merit',
+    eligibility: ['Enrolled in BSc/BS/Integrated MSc', 'Top 1% in Class 12 board exams', 'Under 22 years'],
+    deadline: '2024-04-15',
+    applicationStatus: 'open',
+    description: 'INSPIRE Scholarship promotes the study of natural & basic sciences at undergraduate level. Annual scholarship of INR 80,000 for 5 years.',
+    link: '#',
+    category: 'central-govt',
+    minGpa: 90,
+    forClass: 'UG',
+  },
+  {
+    id: '3',
+    title: 'Tata Trust Scholarship',
+    provider: 'Tata Education & Development Trust',
+    amount: 150000,
+    currency: 'INR',
+    type: 'need-based',
+    eligibility: ['Undergraduate students', 'Family income < 4 LPA', 'Strong academic record'],
+    deadline: '2024-02-28',
+    applicationStatus: 'open',
+    description: 'Tata Trust supports meritorious students from economically disadvantaged backgrounds to pursue undergraduate education at premier institutions.',
+    link: '#',
+    category: 'private',
+    minGpa: 75,
+    forClass: 'UG',
+  },
+  {
+    id: '4',
+    title: 'Aditya Birla Scholarship',
+    provider: 'Aditya Birla Group',
+    amount: 65000,
+    currency: 'INR',
+    type: 'merit',
+    eligibility: ['First year students at IITs, IIMs, BITS', 'Top academic rankers', 'Leadership qualities'],
+    deadline: '2024-08-31',
+    applicationStatus: 'upcoming',
+    description: 'Prestigious scholarship for students pursuing premier education at top Indian institutions based on academic excellence and leadership potential.',
+    link: '#',
+    category: 'private',
+    minGpa: 85,
+    forClass: 'UG/PG',
+  },
+  {
+    id: '5',
+    title: 'Reliance Foundation Undergraduate Scholarship',
+    provider: 'Reliance Foundation',
+    amount: 200000,
+    currency: 'INR',
+    type: 'merit',
+    eligibility: ['First year UG students', 'Min 60% in Class 12', 'Family income < 15 LPA'],
+    deadline: '2024-05-31',
+    applicationStatus: 'open',
+    description: 'Supporting meritorious and deserving undergraduate students from across India to complete their education with financial freedom.',
+    link: '#',
+    category: 'private',
+    minGpa: 60,
+    forClass: 'UG',
+  },
+  {
+    id: '6',
+    title: 'KVPY Fellowship',
+    provider: 'IISc Bangalore / DST',
+    amount: 60000,
+    currency: 'INR',
+    type: 'research',
+    eligibility: ['Class 11, 12 & first year UG students', 'Interest in research careers', 'Pass KVPY aptitude test'],
+    deadline: '2024-09-30',
+    applicationStatus: 'upcoming',
+    description: 'Kishore Vaigyanik Protsahan Yojana is a fellowship program to encourage students to pursue a career in science research.',
+    link: '#',
+    category: 'central-govt',
+    forClass: '11-12/UG',
+  },
+  {
+    id: '7',
+    title: 'Commonwealth Scholarships',
+    provider: 'Commonwealth Scholarship Commission, UK',
+    amount: 0,
+    currency: 'GBP',
+    type: 'merit',
+    eligibility: ['Indian citizens', 'Excellent academic record', 'Postgraduate level studies'],
+    deadline: '2024-12-15',
+    applicationStatus: 'upcoming',
+    description: 'Full scholarships for postgraduate study at UK universities, covering tuition fees, living expenses, and return airfare.',
+    link: '#',
+    category: 'international',
+    minGpa: 85,
+    forClass: 'PG',
+  },
+  {
+    id: '8',
+    title: 'PM Scholarship Scheme for Central Armed Police Forces',
+    provider: 'Ministry of Home Affairs',
+    amount: 25000,
+    currency: 'INR',
+    type: 'minority',
+    eligibility: ['Wards of CAPF/AR personnel', 'Min 60% in Class 12', 'First year UG/PG students'],
+    deadline: '2024-04-30',
+    applicationStatus: 'open',
+    description: 'Prime Minister Scholarship Scheme provides financial assistance to dependent wards and widows of Central Armed Police Forces.',
+    link: '#',
+    category: 'central-govt',
+    minGpa: 60,
+    forClass: 'UG/PG',
+  },
+];
